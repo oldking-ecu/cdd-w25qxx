@@ -15,10 +15,13 @@ w25q系列flash存储器驱动
 需要配置2个参数，1).配置spiid(mcu_hal提供的spi通道)；2).初始化是否对最后一个sector写入回读测试
 具体可以参考user_demo中代码。
 #### 2.使用
-调用初始化后，Info中会记录初始化结果及flash大小等信息，然后调用下述代码进行读写擦。
+调用初始化后，Info中会记录初始化结果及flash大小等信息，然后调用下述代码进行读、写、擦。  
+```c
 uint8 W25Qxx_Read(uint8 ins, uint32 addr, void *rdData, uint32 size);
 uint8 W25Qxx_Write(uint8 ins, uint32 addr, const void *wrData, uint32 size);
 uint8 W25Qxx_Erase(uint8 ins, uint32 addr);
+```
+
 具体可以参考user_demo中代码。
 
 #### 参与贡献
